@@ -118,7 +118,7 @@ themeToggle.addEventListener('click', () => {
 
 // ========== Typing Effect ==========
 const typedTextElement = document.querySelector('.typed-text');
-const texts = ['Développeur Frontend', 'Développeur Backend', 'Designer UI/UX', 'Freelance'];
+const texts = ['Étudiant BUT Informatique', 'Futur RSSI', 'Admin Système', 'Passionné Cybersécurité'];
 let textIndex = 0;
 let charIndex = 0;
 let isDeleting = false;

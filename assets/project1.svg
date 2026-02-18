@@ -1,37 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
   <defs>
     <linearGradient id="proj1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
     </linearGradient>
   </defs>
 
-  <!-- Browser window -->
-  <rect x="20" y="20" width="360" height="260" rx="10" fill="#1e293b"/>
-  <circle cx="45" cy="40" r="8" fill="#ef4444"/>
-  <circle cx="70" cy="40" r="8" fill="#eab308"/>
-  <circle cx="95" cy="40" r="8" fill="#22c55e"/>
+  <!-- Terminal window -->
+  <rect x="20" y="20" width="360" height="260" rx="10" fill="#0f172a"/>
+  <rect x="20" y="20" width="360" height="30" rx="10" fill="#1e293b"/>
+  <circle cx="45" cy="35" r="6" fill="#ef4444"/>
+  <circle cx="65" cy="35" r="6" fill="#eab308"/>
+  <circle cx="85" cy="35" r="6" fill="#22c55e"/>
+  <text x="180" y="40" font-family="monospace" font-size="12" fill="#94a3b8" text-anchor="middle">nmap scan</text>
 
-  <!-- E-commerce layout -->
-  <rect x="40" y="60" width="320" height="200" fill="#0f172a"/>
+  <!-- Scan output -->
+  <text x="35" y="75" font-family="monospace" font-size="11" fill="#22c55e">$ nmap -sV -sC 192.168.1.0/24</text>
+  <text x="35" y="95" font-family="monospace" font-size="10" fill="#94a3b8">Starting Nmap 7.94...</text>
+  <text x="35" y="115" font-family="monospace" font-size="10" fill="#94a3b8">Scanning 256 hosts...</text>
 
-  <!-- Header -->
-  <rect x="40" y="60" width="320" height="30" fill="url(#proj1)"/>
-  <rect x="50" y="70" width="60" height="10" rx="5" fill="#ffffff"/>
-  <rect x="280" y="70" width="30" height="10" rx="5" fill="#ffffff" opacity="0.8"/>
-  <rect x="320" y="70" width="30" height="10" rx="5" fill="#ffffff" opacity="0.8"/>
+  <text x="35" y="140" font-family="monospace" font-size="10" fill="#eab308">PORT     STATE  SERVICE</text>
+  <text x="35" y="158" font-family="monospace" font-size="10" fill="#22c55e">22/tcp   open   ssh</text>
+  <text x="35" y="173" font-family="monospace" font-size="10" fill="#22c55e">80/tcp   open   http</text>
+  <text x="35" y="188" font-family="monospace" font-size="10" fill="#ef4444">443/tcp  open   https (VULN)</text>
+  <text x="35" y="203" font-family="monospace" font-size="10" fill="#22c55e">3306/tcp closed mysql</text>
 
-  <!-- Product cards -->
-  <rect x="50" y="100" width="90" height="70" rx="5" fill="#334155"/>
-  <rect x="150" y="100" width="90" height="70" rx="5" fill="#334155"/>
-  <rect x="250" y="100" width="90" height="70" rx="5" fill="#334155"/>
-
-  <!-- Price tags -->
-  <rect x="60" y="180" width="40" height="10" rx="5" fill="#10b981"/>
-  <rect x="160" y="180" width="40" height="10" rx="5" fill="#10b981"/>
-  <rect x="260" y="180" width="40" height="10" rx="5" fill="#10b981"/>
-
-  <!-- Cart icon -->
-  <rect x="300" y="220" width="50" height="30" rx="5" fill="url(#proj1)"/>
-  <text x="315" y="240" font-family="sans-serif" font-size="14" fill="#ffffff">🛒</text>
+  <!-- Shield icon -->
+  <circle cx="320" cy="200" r="50" fill="#1e293b"/>
+  <path d="M320 160 L350 175 L350 210 Q350 235 320 250 Q290 235 290 210 L290 175 Z"
+        fill="url(#proj1)" opacity="0.9"/>
+  <text x="320" y="215" font-family="sans-serif" font-size="24" fill="#ffffff" text-anchor="middle">🔍</text>
 </svg>
