@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Développeur Web</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Portfolio<span>.</span></a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">À propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Compétences</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projets</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav__buttons">
+                <div class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Section Hero / Accueil -->
+        <section class="home section" id="home">
+            <div class="home__container container">
+                <div class="home__content">
+                    <div class="home__social">
+                        <a href="https://github.com/" target="_blank" class="home__social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="home__social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/" target="_blank" class="home__social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+
+                    <div class="home__info">
+                        <h3 class="home__subtitle">Bonjour, je suis</h3>
+                        <h1 class="home__title">Votre Nom</h1>
+                        <p class="home__description">
+                            <span class="typed-text"></span><span class="cursor">|</span>
+                        </p>
+                        <p class="home__text">
+                            Développeur passionné créant des expériences web modernes et innovantes.
+                        </p>
+                        <div class="home__buttons">
+                            <a href="#contact" class="button">
+                                <i class="fas fa-paper-plane"></i> Me contacter
+                            </a>
+                            <a href="#projects" class="button button--outline">
+                                <i class="fas fa-folder"></i> Voir mes projets
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home__image">
+                    <div class="home__blob">
+                        <img src="assets/profile.svg" alt="Photo de profil" class="home__img">
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="home__scroll">
+                <i class="fas fa-chevron-down home__scroll-icon"></i>
+            </a>
+        </section>
+
+        <!-- Section À propos -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title">À propos de moi</h2>
+                <p class="section__subtitle">Mon introduction</p>
+
+                <div class="about__container">
+                    <div class="about__image">
+                        <div class="about__img-wrapper">
+                            <img src="assets/about.svg" alt="À propos" class="about__img">
+                        </div>
+                    </div>
+
+                    <div class="about__content">
+                        <p class="about__description">
+                            Développeur web passionné avec plusieurs années d'expérience dans la création
+                            d'applications web modernes et performantes. J'aime transformer des idées
+                            créatives en solutions digitales élégantes.
+                        </p>
+
+                        <div class="about__info">
+                            <div class="about__info-item">
+                                <span class="about__info-number">3+</span>
+                                <span class="about__info-text">Années<br>d'expérience</span>
+                            </div>
+                            <div class="about__info-item">
+                                <span class="about__info-number">20+</span>
+                                <span class="about__info-text">Projets<br>réalisés</span>
+                            </div>
+                            <div class="about__info-item">
+                                <span class="about__info-number">15+</span>
+                                <span class="about__info-text">Clients<br>satisfaits</span>
+                            </div>
+                        </div>
+
+                        <a href="assets/cv.pdf" class="button" download>
+                            <i class="fas fa-download"></i> Télécharger CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section__title">Compétences</h2>
+                <p class="section__subtitle">Mes connaissances techniques</p>
+
+                <div class="skills__container">
+                    <div class="skills__group">
+                        <h3 class="skills__title">
+                            <i class="fas fa-code"></i> Frontend
+                        </h3>
+                        <div class="skills__list">
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>HTML5</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>CSS3 / SASS</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>JavaScript</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>React</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills__group">
+                        <h3 class="skills__title">
+                            <i class="fas fa-server"></i> Backend
+                        </h3>
+                        <div class="skills__list">
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-node-js"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>Node.js</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>Python</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>SQL / MongoDB</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__icon">
+                                    <i class="fab fa-git-alt"></i>
+                                </div>
+                                <div class="skills__info">
+                                    <h4>Git / GitHub</h4>
+                                    <div class="skills__bar">
+                                        <div class="skills__progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title">Projets</h2>
+                <p class="section__subtitle">Mes réalisations récentes</p>
+
+                <div class="projects__filters">
+                    <button class="projects__filter active" data-filter="all">Tous</button>
+                    <button class="projects__filter" data-filter="web">Web</button>
+                    <button class="projects__filter" data-filter="app">Application</button>
+                    <button class="projects__filter" data-filter="design">Design</button>
+                </div>
+
+                <div class="projects__container">
+                    <article class="project__card" data-category="web">
+                        <div class="project__image">
+                            <img src="assets/project1.svg" alt="Projet 1">
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" title="Voir le projet">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project__link" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Site E-commerce</h3>
+                            <p class="project__description">
+                                Plateforme e-commerce complète avec panier, paiement et gestion des commandes.
+                            </p>
+                            <div class="project__tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card" data-category="app">
+                        <div class="project__image">
+                            <img src="assets/project2.svg" alt="Projet 2">
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" title="Voir le projet">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project__link" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Application de Tâches</h3>
+                            <p class="project__description">
+                                Application de gestion de tâches avec drag & drop et synchronisation cloud.
+                            </p>
+                            <div class="project__tags">
+                                <span>Vue.js</span>
+                                <span>Firebase</span>
+                                <span>PWA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card" data-category="web">
+                        <div class="project__image">
+                            <img src="assets/project3.svg" alt="Projet 3">
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" title="Voir le projet">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project__link" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Blog Personnel</h3>
+                            <p class="project__description">
+                                Blog moderne avec CMS intégré, commentaires et newsletter.
+                            </p>
+                            <div class="project__tags">
+                                <span>Next.js</span>
+                                <span>Tailwind</span>
+                                <span>Sanity</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card" data-category="design">
+                        <div class="project__image">
+                            <img src="assets/project4.svg" alt="Projet 4">
+                            <div class="project__overlay">
+                                <a href="#" class="project__link" title="Voir le projet">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project__link" title="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Dashboard Analytics</h3>
+                            <p class="project__description">
+                                Interface de visualisation de données avec graphiques interactifs.
+                            </p>
+                            <div class="project__tags">
+                                <span>Figma</span>
+                                <span>D3.js</span>
+                                <span>Chart.js</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title">Contact</h2>
+                <p class="section__subtitle">Travaillons ensemble</p>
+
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="fas fa-envelope contact__card-icon"></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <p class="contact__card-data">votre@email.com</p>
+                            <a href="mailto:votre@email.com" class="contact__card-link">
+                                Écrire <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="fab fa-linkedin contact__card-icon"></i>
+                            <h3 class="contact__card-title">LinkedIn</h3>
+                            <p class="contact__card-data">@votre-profil</p>
+                            <a href="https://linkedin.com/" target="_blank" class="contact__card-link">
+                                Connecter <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="fas fa-map-marker-alt contact__card-icon"></i>
+                            <h3 class="contact__card-title">Localisation</h3>
+                            <p class="contact__card-data">Paris, France</p>
+                            <a href="#" class="contact__card-link">
+                                Voir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact__form" id="contact-form">
+                        <div class="contact__form-group">
+                            <label for="name" class="contact__form-label">Nom</label>
+                            <input type="text" id="name" name="name" class="contact__form-input" placeholder="Votre nom" required>
+                        </div>
+
+                        <div class="contact__form-group">
+                            <label for="email" class="contact__form-label">Email</label>
+                            <input type="email" id="email" name="email" class="contact__form-input" placeholder="Votre email" required>
+                        </div>
+
+                        <div class="contact__form-group">
+                            <label for="subject" class="contact__form-label">Sujet</label>
+                            <input type="text" id="subject" name="subject" class="contact__form-input" placeholder="Sujet du message" required>
+                        </div>
+
+                        <div class="contact__form-group">
+                            <label for="message" class="contact__form-label">Message</label>
+                            <textarea id="message" name="message" class="contact__form-input contact__form-textarea" placeholder="Votre message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="button contact__form-button">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+
+                        <p class="contact__form-message" id="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">Portfolio<span>.</span></a>
+
+                <ul class="footer__links">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="footer__social">
+                    <a href="https://github.com/" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer__copy">
+                &copy; 2026 Portfolio. Tous droits réservés.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <a href="#" class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

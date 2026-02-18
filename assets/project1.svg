@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="proj1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Browser window -->
+  <rect x="20" y="20" width="360" height="260" rx="10" fill="#1e293b"/>
+  <circle cx="45" cy="40" r="8" fill="#ef4444"/>
+  <circle cx="70" cy="40" r="8" fill="#eab308"/>
+  <circle cx="95" cy="40" r="8" fill="#22c55e"/>
+
+  <!-- E-commerce layout -->
+  <rect x="40" y="60" width="320" height="200" fill="#0f172a"/>
+
+  <!-- Header -->
+  <rect x="40" y="60" width="320" height="30" fill="url(#proj1)"/>
+  <rect x="50" y="70" width="60" height="10" rx="5" fill="#ffffff"/>
+  <rect x="280" y="70" width="30" height="10" rx="5" fill="#ffffff" opacity="0.8"/>
+  <rect x="320" y="70" width="30" height="10" rx="5" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Product cards -->
+  <rect x="50" y="100" width="90" height="70" rx="5" fill="#334155"/>
+  <rect x="150" y="100" width="90" height="70" rx="5" fill="#334155"/>
+  <rect x="250" y="100" width="90" height="70" rx="5" fill="#334155"/>
+
+  <!-- Price tags -->
+  <rect x="60" y="180" width="40" height="10" rx="5" fill="#10b981"/>
+  <rect x="160" y="180" width="40" height="10" rx="5" fill="#10b981"/>
+  <rect x="260" y="180" width="40" height="10" rx="5" fill="#10b981"/>
+
+  <!-- Cart icon -->
+  <rect x="300" y="220" width="50" height="30" rx="5" fill="url(#proj1)"/>
+  <text x="315" y="240" font-family="sans-serif" font-size="14" fill="#ffffff">🛒</text>
+</svg>
